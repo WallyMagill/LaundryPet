@@ -11,7 +11,9 @@
         "-scheme",
         "LaundryPets",
         "-destination",
-        "platform=iOS Simulator,name=iPhone 15",
+        "generic/platform=iOS Simulator",
+        "-derivedDataPath",
+        "${workspaceFolder}/DerivedData",
         "-configuration",
         "Debug",
         "build"
@@ -35,6 +37,7 @@
         "generic/platform=iOS",
         "-configuration",
         "Release",
+        "CODE_SIGNING_ALLOWED=NO",
         "build"
       ],
       "group": "build",
@@ -63,8 +66,12 @@
         "LaundryPets.xcodeproj",
         "-scheme",
         "LaundryPets",
+        "-testPlan",
+        "LaundryPets",
         "-destination",
-        "platform=iOS Simulator,name=iPhone 15"
+        "platform=iOS Simulator,name=iPhone 16 Pro,OS=latest",
+        "-derivedDataPath",
+        "${workspaceFolder}/DerivedData"
       ],
       "group": "test",
       "problemMatcher": ["$xcode"]
@@ -86,14 +93,6 @@
           "message": 5
         }
       }
-    },
-    {
-      "label": "Format Swift Code",
-      "type": "shell",
-      "command": "swiftformat",
-      "args": [".", "--config", ".swiftformat"],
-      "problemMatcher": []
     }
   ]
 }
-

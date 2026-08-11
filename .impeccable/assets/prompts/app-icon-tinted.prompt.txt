@@ -1,0 +1,7 @@
+Use case: precise-object-edit
+Asset type: targeted color correction of the Laundry Pets iOS tinted app icon
+Input images: Image 1 is the tinted icon edit target; Image 2 is the approved default icon used only to lock exact composition and character identity.
+Primary request: Remove the remaining warm color cast from Image 1. Change only chroma: render the entire image as mathematically neutral grayscale so every visible pixel has equal red, green, and blue channel values. Preserve the exact luminance hierarchy, composition, geometry, crop, Tumble silhouette and identity, face, ear construction, stripe count, blank side tag, large disk, single cloud, texture simplification, and edge-to-edge opaque square from Image 1. Image 2 is identity reference only.
+Value system: near-black charcoal background; near-white Tumble; mid-light gray stripes; near-black embroidery and tag; light-gray disk; near-white cloud. Keep crisp separate value regions and legibility at 40 points.
+Constraints: exact neutral grayscale only with no warm, cool, blue, yellow, or sepia cast; no transparent pixels; no geometry changes; no added or removed elements; no words, border, rounded-square mask, gradient, shadow, glow, gloss, watermark, or decoration.
+Avoid: recoloring, restyling, moving elements, changing expression, changing texture, or reducing contrast.

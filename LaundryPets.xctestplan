@@ -1,0 +1,48 @@
+{
+  "configurations" : [
+    {
+      "id" : "3B9A146F-EB60-4BCE-A2C6-1559056B03E7",
+      "name" : "English (United States)",
+      "options" : {
+        "language" : "en",
+        "region" : "US"
+      }
+    }
+  ],
+  "defaultOptions" : {
+    "codeCoverage" : {
+      "targets" : [
+        {
+          "containerPath" : "container:LaundryPets.xcodeproj",
+          "identifier" : "7C8B85732E8DE12B005EF7C1",
+          "name" : "LaundryPets"
+        }
+      ]
+    },
+    "targetForVariableExpansion" : {
+      "containerPath" : "container:LaundryPets.xcodeproj",
+      "identifier" : "7C8B85732E8DE12B005EF7C1",
+      "name" : "LaundryPets"
+    },
+    "testTimeoutsEnabled" : true
+  },
+  "testTargets" : [
+    {
+      "parallelizable" : true,
+      "target" : {
+        "containerPath" : "container:LaundryPets.xcodeproj",
+        "identifier" : "7C8B85822E8DE12D005EF7C1",
+        "name" : "LaundryPetsTests"
+      }
+    },
+    {
+      "parallelizable" : false,
+      "target" : {
+        "containerPath" : "container:LaundryPets.xcodeproj",
+        "identifier" : "7C8B858C2E8DE12D005EF7C1",
+        "name" : "LaundryPetsUITests"
+      }
+    }
+  ],
+  "version" : 1
+}

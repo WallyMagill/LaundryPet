@@ -1,0 +1,11 @@
+Use case: illustration-story
+Asset type: first-screen onboarding illustration for a native iPhone app, semantic text added in SwiftUI
+Input images: Image 1 is the canonical Tumble settled master and must be used as the exact character identity reference.
+Primary request: Illustrate the Laundry Pets idea in one calm adult-charming portrait image: Tumble sits centered in a welcoming household textile-weather habitat while a simple three-part path made of folded fabric forms moves gently from rumpled towel texture, through a fresh sky-blue breeze band, to a neatly folded cloud-white textile stack. The image should communicate “care for your laundry companion by completing the routine” without words or literal UI.
+Scene/backdrop: Domestic Weather Station world as a modern screen-printed textile atlas; saturated sky-blue field, one large soft sun-yellow disk, broad cloud-white textile shapes, subtle deep-navy stitched contours, sparing coral only if needed; no actual room or appliance.
+Subject: reproduce Tumble from Image 1 with the same low stable oval-bean body, folded towel-corner ears, small navy embroidered eyes and content mouth, two sky-blue lower-body stripes and ear stripes, blank navy side tag, terry material, proportions, and adult restraint.
+Style/medium: tactile flat editorial screen print on woven textile, visible controlled fibers inside forms, authored crisp contours, coherent with the approved Pet Horizon direction.
+Composition/framing: portrait 2:3 image, full bleed, Tumble in lower-middle at about 38% of canvas height, generous calm upper negative space for native onboarding title and copy overlays, fabric path arranged around—not over—the character.
+Lighting/mood: optimistic, grounded, calm morning care; no drama.
+Constraints: no baked-in text, letters, numbers, logo, watermark, controls, phone frame, appliance, basket, paw prints, hearts, coins, XP, speech bubble, second character, human hands, guilt, sadness, gradients, floating glass cards, or hard drop shadows.
+Avoid: children’s-book cuteness, baby proportions, literal weather forecast UI, clutter, photoreal room, washing machine, stock illustration style, restyling Tumble.

@@ -1,0 +1,9 @@
+Use case: stylized-concept
+Asset type: edge-safe repeating visual texture for native iOS home illustration layers
+Primary request: Create the Laundry Pets “Domestic Weather Station” textile habitat as a quiet, production-quality square background plate. It should evoke a modern screen-printed textile atlas of household weather: abstract rolling woven terrain, two broad cloud-white towel-fold silhouettes, sparse deep-navy contour stitching, and one restrained sun-yellow circular weather mark.
+Scene/backdrop: full-bleed saturated sky-blue field; no horizon-dependent composition and no central focal subject; distribute forms so any edge can be cropped safely in portrait or landscape UI layers.
+Style/medium: flat editorial screen print on woven cotton; subtle fiber grain and slight intentional ink misregistration only; authored vector-like shapes with tactile material, sophisticated adult utility.
+Composition/framing: square edge-safe composition, calm low-frequency pattern, broad shapes, open center region that can sit behind a character, no important object clipped by an edge, no frame or border.
+Color palette: saturated sky blue #3F8EDB dominant, cloud white #F7F4EA, deep navy #0B2345 line work, trace sun yellow #F5C542.
+Constraints: background/environment only; no character, face, animal, person, laundry appliance, basket, clothesline, clothing, text, logo, watermark, gradient, glass effect, realistic landscape, drop shadow, or tiny decorative clutter.
+Avoid: weather-app icons, repeating emoji-like symbols, paw prints, hearts, childish nursery patterns, photographic texture, 3D depth, seams, hard perspective, central sun behind a character.

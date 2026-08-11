@@ -1,0 +1,8 @@
+{
+  "name": "Pet Horizon",
+  "direction": "Domestic Weather Station",
+  "viewport": "852x1847 portrait iPhone composition",
+  "promptFile": "pet-horizon.prompt.txt",
+  "approved": true,
+  "approval": "Delegated by the user. Selected because it makes the companion emotionally central while keeping status, primary action, routine, and recent progress legible in one viewport."
+}

@@ -1,0 +1,8 @@
+Use case: precise-object-edit
+Asset type: Tumble character state cutout for native iOS home hero
+Input images: Image 1 is the canonical settled master anchor and edit target.
+Primary request: Derive the DUE state from Image 1. Change only the pose and restrained expression: make the towel body slightly and naturally rumpled, tip the viewer-right folded-corner ear a little lower, keep both small navy eyes open and attentive, and replace the content smile with a tiny neutral straight-to-soft embroidered mouth. The feeling is mildly ready for care and entirely recoverable.
+Identity invariants: preserve the exact same character identity, body proportions, canvas placement, three-quarter frontal viewpoint, baseline, folded-corner ear construction, eye spacing and size, navy embroidery, terry texture, two sky-blue lower-body stripes, matching ear stripes, blank navy tag on viewer-left side, palette, lighting, authored contour, and approximately 72% canvas-height occupancy from Image 1.
+Scene/backdrop: keep the perfectly flat, uniform solid #ff00ff chroma-key background unchanged, including every corner; no shadow, gradient, texture, floor plane, reflection, or lighting variation; do not use #ff00ff in the subject.
+Constraints: one complete character only with generous padding; no tears, frown, dirt, illness, pleading, anxiety, text, watermark, cast shadow, scenery, extra objects, clothing, collar, appliances, bubbles, or second character.
+Avoid: redesigning or restyling Tumble; dog/rabbit cues; babyish emotion; changing stripe count, tag placement, material, colors, scale, crop, or camera.

@@ -1,0 +1,11 @@
+Use case: logo-brand
+Asset type: production iOS application icon master, default appearance
+Input images: Image 1 is the canonical Tumble settled master and must be used as the exact character identity reference.
+Primary request: Compose an original, iconic square app illustration for Laundry Pets. Tumble fills most of the square, instantly recognizable at 40 points, against the Domestic Weather Station world.
+Subject: reproduce Tumble’s defining silhouette and face from Image 1: low rounded cloud-white terry towel bean, two short outward folded-corner ears, two small deep-navy embroidered oval eyes, short content embroidered smile, two sky-blue lower-body stripes with matching ear stripes, and a tiny blank navy side tag. Simplify internal terry texture enough for app-icon clarity while retaining tactile textile character.
+Scene/backdrop: saturated sky-blue flat field, one large sun-yellow disk offset behind Tumble, exactly one broad cloud-white textile shape, and minimal deep-navy stitched line work. All elements are composed deliberately as one bold mark, not a scene.
+Style/medium: high-craft flat screen-printed textile illustration; crisp strong silhouette, subtle woven grain, slight authored ink texture, adult-charming and modern.
+Composition/framing: square edge-to-edge artwork, Tumble occupies about 76% of the canvas, face and ears fully visible, balanced at small size, essential elements safely inside icon crop area; no transparent pixels.
+Color palette: sky blue #3F8EDB, cloud white #F7F4EA, deep navy #0B2345, sun yellow #F5C542.
+Constraints: one character only; no words, letters, numbers, logo text, border, rounded-square mask, drop shadow, paw print, laundry basket, appliance, clothesline, human hand, heart, coin, badge, watermark, tiny detail, gradient, gloss, 3D, or photorealism.
+Avoid: generic pet icon, dog/rabbit specificity, baby-animal eyes, overbusy scenery, excessive fiber detail, elements touching the square edge in a fragile way, restyling Tumble.

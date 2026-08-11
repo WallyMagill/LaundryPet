@@ -1,0 +1,8 @@
+Use case: precise-object-edit
+Asset type: targeted correction of the Tumble celebrating character state
+Input images: Image 1 is the celebrating edit target; Image 2 is the canonical settled master used only to lock identity.
+Primary request: Correct exactly one missed pose cue in Image 1. Add exactly two small raised TOWEL-FOLD NUBS emerging symmetrically from the left and right MID-BODY SIDES below the face and above the blue stripes. Each nub is a soft triangular rounded fold of the same cloud-white terry material, about one quarter the size of an ear, angled warmly upward, with no fingers or hand anatomy. Preserve Image 1’s lifted body, slightly open folded-corner ears, warm smile, bright eyes, and exactly three separated sun-yellow confetti shapes.
+Identity invariants: keep all other pixels and design qualities as close as possible to Image 1; preserve Tumble’s exact proportions, placement, ear construction, face, embroidery, terry texture, two lower-body stripes, matching ear stripes, blank navy tag, lighting, colors, contour, crop, and uniform chroma background. Image 2 is identity reference only.
+Scene/backdrop: perfectly flat uniform solid #ff00ff across the entire background; no shadows, gradients, floor, reflection, scenery, or #ff00ff in the subject.
+Constraints: one complete character; exactly two small mid-body fold-nubs and exactly three yellow confetti shapes; no new objects, text, watermark, hearts, stars, coins, human hands, clothing, appliances, bubbles, or second character.
+Avoid: turning nubs into extra ears, arms, paws, hands, or detached objects; changing any unrequested feature.

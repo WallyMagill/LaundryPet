@@ -1,0 +1,8 @@
+Use case: precise-object-edit
+Asset type: targeted correction of the Tumble awaiting-action character state
+Input images: Image 1 is the awaiting-action edit target; Image 2 is the canonical settled master used only to lock identity.
+Primary request: Correct exactly one missed pose cue in Image 1. Return the viewer-right folded-corner EAR to the same short, outward, naturally open orientation as the corresponding ear in Image 2. Add exactly one small raised TOWEL-FOLD NUB emerging from the viewer-right MID-BODY SIDE below the face and above the blue stripes. It is a soft triangular rounded fold of the same cloud-white terry material, about one quarter the size of an ear, angled modestly upward like a subtle gesture, with no fingers or hand anatomy. Retain the slight forward lean, open alert eyes, and encouraging smile from Image 1.
+Identity invariants: keep all other pixels and design qualities as close as possible to Image 1; preserve Tumble’s exact proportions, placement, baseline, opposite ear, face, embroidery, terry texture, two lower-body stripes, matching ear stripes, blank navy tag, lighting, colors, contour, crop, and uniform chroma background. Image 2 is identity reference only.
+Scene/backdrop: perfectly flat uniform solid #ff00ff across the entire background; no shadows, gradients, floor, reflection, scenery, or #ff00ff in the subject.
+Constraints: one complete character; exactly one small mid-body fold-nub on viewer-right; two ordinary folded-corner ears; no new objects, text, watermark, alarm marks, human hand, clothing, appliances, bubbles, or second character.
+Avoid: turning the nub into an ear, arm, paw, hand, wave, or detached object; changing any unrequested feature.

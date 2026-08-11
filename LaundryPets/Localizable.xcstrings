@@ -1,0 +1,1218 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "%@ could use some care" : {
+
+    },
+    "%@ in progress" : {
+
+    },
+    "%@ is ready" : {
+
+    },
+    "%@ wasn’t deleted" : {
+
+    },
+    "%@, %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@, %2$@"
+          }
+        }
+      }
+    },
+    "%@, %@ %@, %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@, %2$@ %3$@, %4$@"
+          }
+        }
+      }
+    },
+    "%@, %@, %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@, %2$@, %3$@"
+          }
+        }
+      }
+    },
+    "%@, %@, %@ %@, %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@, %2$@, %3$@ %4$@, %5$@"
+          }
+        }
+      }
+    },
+    "%@, %@, %@, Deleting companion" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@, %2$@, %3$@, Deleting companion"
+          }
+        }
+      }
+    },
+    "%@, %@, %@, Routine in progress" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@, %2$@, %3$@, Routine in progress"
+          }
+        }
+      }
+    },
+    "%@, %@, %@, Routine in progress, Deleting companion" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@, %2$@, %3$@, Routine in progress, Deleting companion"
+          }
+        }
+      }
+    },
+    "%@, %@. %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@, %2$@. %3$@"
+          }
+        }
+      }
+    },
+    "%@, manual, %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@, manual, %2$@"
+          }
+        }
+      }
+    },
+    "%@, timed, %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@, timed, %2$@"
+          }
+        }
+      }
+    },
+    "%@. %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@. %2$@"
+          }
+        }
+      }
+    },
+    "%@’s laundry is ready for a wash." : {
+
+    },
+    "%lld loads completed" : {
+
+    },
+    "%lld loads in rhythm" : {
+
+    },
+    "1 load completed" : {
+
+    },
+    "1 load in rhythm" : {
+
+    },
+    "A companion for the laundry you keep up with" : {
+
+    },
+    "A complete everyday laundry routine." : {
+
+    },
+    "A full routine is finished. %@ is looking bright." : {
+
+    },
+    "A gentle companion for getting laundry all the way done." : {
+
+    },
+    "A laundry routine needs at least one step." : {
+
+    },
+    "A person" : {
+
+    },
+    "A shorter routine when putting away happens separately." : {
+
+    },
+    "About" : {
+
+    },
+    "About Laundry Pets" : {
+
+    },
+    "Account" : {
+
+    },
+    "Activewear" : {
+
+    },
+    "Add 10 Minutes" : {
+
+    },
+    "Add Companion" : {
+
+    },
+    "Add Pet" : {
+
+    },
+    "Add Step" : {
+
+    },
+    "Add a step" : {
+
+    },
+    "Add at least one laundry step." : {
+
+    },
+    "Add companion" : {
+
+    },
+    "Adding ten minutes" : {
+
+    },
+    "Advertising" : {
+
+    },
+    "After you finish a load, this rhythm determines when the companion is ready for care again." : {
+
+    },
+    "All settled in" : {
+
+    },
+    "Allow Notifications" : {
+
+    },
+    "Allowed" : {
+
+    },
+    "Allowed for this session" : {
+
+    },
+    "Analytics" : {
+
+    },
+    "Another settings change is still being saved. Please wait a moment." : {
+
+    },
+    "App version" : {
+
+    },
+    "Appearance" : {
+
+    },
+    "As needed" : {
+
+    },
+    "At a glance" : {
+
+    },
+    "Automatic" : {
+
+    },
+    "Back" : {
+
+    },
+    "Back in rhythm" : {
+
+    },
+    "Build" : {
+
+    },
+    "Cancel" : {
+
+    },
+    "Cancel Cycle" : {
+
+    },
+    "Care rhythm" : {
+
+    },
+    "Care streak" : {
+
+    },
+    "Category" : {
+
+    },
+    "Category name" : {
+
+    },
+    "Choose a care rhythm" : {
+
+    },
+    "Choose a routine" : {
+
+    },
+    "Choose a short name you’ll enjoy seeing in reminders." : {
+
+    },
+    "Choose a valid care rhythm." : {
+
+    },
+    "Choose a valid laundry schedule." : {
+
+    },
+    "Choose the physical action that comes next." : {
+
+    },
+    "Choose the steps, timing, and order yourself." : {
+
+    },
+    "Choose your own ordered steps. Current steps: %@" : {
+
+    },
+    "Cloud sync" : {
+
+    },
+    "Companion" : {
+
+    },
+    "Companion name" : {
+
+    },
+    "Companion unavailable" : {
+
+    },
+    "Companion wasn’t deleted" : {
+
+    },
+    "Companions" : {
+
+    },
+    "Completed" : {
+
+    },
+    "Completed loads" : {
+
+    },
+    "Confirm the laundry is finished and bring your companion home." : {
+
+    },
+    "Confirm this step when the laundry is finished." : {
+
+    },
+    "Confirmed" : {
+
+    },
+    "Continue" : {
+
+    },
+    "Couldn’t save changes" : {
+
+    },
+    "Create Your Laundry Pet" : {
+
+    },
+    "Create a Companion" : {
+
+    },
+    "Create a pet for towels, sheets, everyday clothes, or someone you care for. Laundry becomes their routine—and yours." : {
+
+    },
+    "Create another laundry companion" : {
+
+    },
+    "Create one companion for the laundry you want help keeping up with." : {
+
+    },
+    "Creating companion…" : {
+
+    },
+    "Custom" : {
+
+    },
+    "Custom Step" : {
+
+    },
+    "Custom routine" : {
+
+    },
+    "Custom step" : {
+
+    },
+    "Custom steps need a name." : {
+
+    },
+    "Cycle ended. Progress is saved in History." : {
+
+    },
+    "Dark" : {
+
+    },
+    "Data" : {
+
+    },
+    "Day" : {
+
+    },
+    "Delete" : {
+
+    },
+    "Delete %@?" : {
+
+    },
+    "Delete All Laundry Data" : {
+
+    },
+    "Delete Companion" : {
+
+    },
+    "Delete Everything" : {
+
+    },
+    "Delete all laundry data?" : {
+
+    },
+    "Delete this companion?" : {
+
+    },
+    "Deleted %@" : {
+
+    },
+    "Deleting %@" : {
+
+    },
+    "Deleting companion" : {
+
+    },
+    "Deleting companion…" : {
+
+    },
+    "Deleting removes this companion’s routine and history from this iPhone." : {
+
+    },
+    "Delicates" : {
+
+    },
+    "Delivered quietly" : {
+
+    },
+    "Done" : {
+
+    },
+    "Dry" : {
+
+    },
+    "Duration" : {
+
+    },
+    "Each companion can run one laundry routine at a time." : {
+
+    },
+    "Edit Custom Routine" : {
+
+    },
+    "Edit companion" : {
+
+    },
+    "End %@’s cycle?" : {
+
+    },
+    "End Cycle" : {
+
+    },
+    "End this pet's laundry cycle before deleting it." : {
+
+    },
+    "Ended early" : {
+
+    },
+    "Ending this cycle" : {
+
+    },
+    "Enter the person whose laundry this companion represents." : {
+
+    },
+    "Every %@" : {
+
+    },
+    "Every %lld days" : {
+
+    },
+    "Every companion, active routine, and history entry will be removed from this iPhone. This can’t be undone." : {
+
+    },
+    "Every day" : {
+
+    },
+    "Every few days" : {
+
+    },
+    "Every finished load starts a rhythm" : {
+
+    },
+    "Every routine step must be unique." : {
+
+    },
+    "Everyday clothes" : {
+
+    },
+    "Feedback" : {
+
+    },
+    "Finish Setup" : {
+
+    },
+    "Finish or end the active laundry cycle before deleting this companion." : {
+
+    },
+    "Finish or end the active routine before deleting this companion." : {
+
+    },
+    "Finish this cycle" : {
+
+    },
+    "Finished" : {
+
+    },
+    "Finished laundry routines will appear here with their steps and timing." : {
+
+    },
+    "Finishing this cycle" : {
+
+    },
+    "For delicates, linens, and air-dried loads." : {
+
+    },
+    "Getting your laundry companions ready" : {
+
+    },
+    "Getting your laundry companions ready…" : {
+
+    },
+    "Give this routine a name." : {
+
+    },
+    "Give towels, sheets, everyday clothes, or someone’s laundry a gentle routine—and always know the next step." : {
+
+    },
+    "Hang Dry" : {
+
+    },
+    "Hang dry" : {
+
+    },
+    "Haptic feedback" : {
+
+    },
+    "Haptics confirm important actions such as advancing a laundry step. Reduce Motion is always respected independently in iPhone Settings." : {
+
+    },
+    "Help & Support" : {
+
+    },
+    "History" : {
+
+    },
+    "History entry unavailable" : {
+
+    },
+    "History isn’t available" : {
+
+    },
+    "Home" : {
+
+    },
+    "Its routine and history will be removed from this iPhone. This can’t be undone." : {
+
+    },
+    "Keep Going" : {
+
+    },
+    "Keep the routine to eight steps or fewer." : {
+
+    },
+    "Know when the next step is ready" : {
+
+    },
+    "Laundry" : {
+
+    },
+    "Laundry Pets" : {
+
+    },
+    "Laundry Pets asks only after showing how timers and due reminders help. You can continue without notifications." : {
+
+    },
+    "Laundry Pets can tell you which companion needs attention when a washer or dryer timer finishes. Due reminders can also help you return to a routine at the rhythm you chose." : {
+
+    },
+    "Laundry Pets couldn’t open" : {
+
+    },
+    "Laundry Pets couldn’t save that change. Your existing data is still here; please try again." : {
+
+    },
+    "Laundry Pets stores companion, routine, timer, preference, and history data locally on this iPhone." : {
+
+    },
+    "Laundry Pets stores its first-release data locally on this iPhone." : {
+
+    },
+    "Laundry category" : {
+
+    },
+    "Laundry data wasn’t deleted" : {
+
+    },
+    "Laundry responsibility" : {
+
+    },
+    "Laundry routine" : {
+
+    },
+    "Laundry-due reminders" : {
+
+    },
+    "Light" : {
+
+    },
+    "Loading history…" : {
+
+    },
+    "Manage %@" : {
+
+    },
+    "Manage Pets" : {
+
+    },
+    "Manual confirmation" : {
+
+    },
+    "Manual step" : {
+
+    },
+    "Mark %@ done" : {
+
+    },
+    "Meet Your Companion" : {
+
+    },
+    "Meet the companion behind your laundry" : {
+
+    },
+    "Meet your companion" : {
+
+    },
+    "Move the laundry to %@." : {
+
+    },
+    "Move to %@" : {
+
+    },
+    "My routine" : {
+
+    },
+    "Name step %lld." : {
+
+    },
+    "Name this laundry category." : {
+
+    },
+    "Name your companion." : {
+
+    },
+    "Needs attention" : {
+
+    },
+    "Next" : {
+
+    },
+    "Next care %@." : {
+
+    },
+    "No automatic due date" : {
+
+    },
+    "No companions yet" : {
+
+    },
+    "No completed loads yet" : {
+
+    },
+    "No repeating due date" : {
+
+    },
+    "None" : {
+
+    },
+    "Not included" : {
+
+    },
+    "Not requested" : {
+
+    },
+    "Not required" : {
+
+    },
+    "Not selected" : {
+
+    },
+    "Notification permission has not been requested." : {
+
+    },
+    "Notification permission is off at the system level. Open iPhone Settings to allow it again." : {
+
+    },
+    "Notification sounds" : {
+
+    },
+    "Notification, sound, haptic, reminder, and appearance preferences will return to their defaults. Your companions and history will stay." : {
+
+    },
+    "Notifications" : {
+
+    },
+    "Notifications are off in iPhone Settings" : {
+
+    },
+    "Notifications are off in iPhone Settings." : {
+
+    },
+    "Notifications are ready" : {
+
+    },
+    "Notifications are ready for this session" : {
+
+    },
+    "Notifications are ready for this session." : {
+
+    },
+    "Notifications are ready." : {
+
+    },
+    "Notifications aren’t available in the current environment. Timers still reconcile when you return to Laundry Pets." : {
+
+    },
+    "Notifications aren’t available on this device" : {
+
+    },
+    "Notifications aren’t available on this device." : {
+
+    },
+    "Notifications stay on this iPhone. You can change stage and due reminders separately in Settings." : {
+
+    },
+    "Now" : {
+
+    },
+    "OK" : {
+
+    },
+    "Off in iPhone Settings" : {
+
+    },
+    "One companion is a complete Laundry Pets experience. Add another only when it represents a distinct laundry responsibility." : {
+
+    },
+    "One last step" : {
+
+    },
+    "Open care history" : {
+
+    },
+    "Open iPhone Settings" : {
+
+    },
+    "Opens companion settings" : {
+
+    },
+    "Opens in your browser" : {
+
+    },
+    "Opens load details" : {
+
+    },
+    "Person’s name" : {
+
+    },
+    "Planned %@" : {
+
+    },
+    "Please choose a name." : {
+
+    },
+    "Please try again." : {
+
+    },
+    "Privacy" : {
+
+    },
+    "Put Away" : {
+
+    },
+    "Put away" : {
+
+    },
+    "Put the steps in the same order you handle the laundry. Manual steps wait for you without running a timer." : {
+
+    },
+    "Quiet notifications are ready" : {
+
+    },
+    "Quiet notifications are ready." : {
+
+    },
+    "Ready for a fresh start" : {
+
+    },
+    "Ready for care" : {
+
+    },
+    "Ready for the next load" : {
+
+    },
+    "Ready to %@" : {
+
+    },
+    "Ready when you are" : {
+
+    },
+    "Refresh history and try again." : {
+
+    },
+    "Reminders couldn’t be updated. Laundry Pets will try again automatically." : {
+
+    },
+    "Repeat" : {
+
+    },
+    "Represents" : {
+
+    },
+    "Required. Enter a name to continue." : {
+
+    },
+    "Required. Enter whose laundry this companion represents." : {
+
+    },
+    "Required. Name this laundry category to continue." : {
+
+    },
+    "Reset Saved Settings" : {
+
+    },
+    "Reset Settings" : {
+
+    },
+    "Reset settings?" : {
+
+    },
+    "Result" : {
+
+    },
+    "Routine" : {
+
+    },
+    "Routine in progress" : {
+
+    },
+    "Routine name" : {
+
+    },
+    "Routine wasn’t saved" : {
+
+    },
+    "Save" : {
+
+    },
+    "Saved settings could not be read. The original data was preserved." : {
+
+    },
+    "Saved settings were created by a newer version of Laundry Pets. Update the app to continue." : {
+
+    },
+    "Saving changes…" : {
+
+    },
+    "Saving routine" : {
+
+    },
+    "Saving routine…" : {
+
+    },
+    "Selected" : {
+
+    },
+    "Set Up Later" : {
+
+    },
+    "Set step %lld between 1 minute and 24 hours." : {
+
+    },
+    "Setting wasn’t changed" : {
+
+    },
+    "Settings" : {
+
+    },
+    "Settings weren’t reset" : {
+
+    },
+    "Setup needs another moment" : {
+
+    },
+    "Setup progress" : {
+
+    },
+    "Sheets" : {
+
+    },
+    "Skip Intro" : {
+
+    },
+    "Some reminders are waiting for notification capacity. Laundry Pets will try again automatically." : {
+
+    },
+    "Some saved laundry data could not be read." : {
+
+    },
+    "Something else" : {
+
+    },
+    "Something needs another moment" : {
+
+    },
+    "Start %@" : {
+
+    },
+    "Start a load whenever this laundry is ready." : {
+
+    },
+    "Start a load whenever this laundry needs care." : {
+
+    },
+    "Start the timer when the laundry is in place." : {
+
+    },
+    "Started" : {
+
+    },
+    "Starting laundry" : {
+
+    },
+    "Stay on track" : {
+
+    },
+    "Step" : {
+
+    },
+    "Step %lld of %lld" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Step %1$lld of %2$lld"
+          }
+        }
+      }
+    },
+    "Step name" : {
+
+    },
+    "Steps" : {
+
+    },
+    "Ten minutes added." : {
+
+    },
+    "That action is not available right now." : {
+
+    },
+    "That laundry cycle could not be found." : {
+
+    },
+    "That pet could not be found." : {
+
+    },
+    "That routine belongs to a different pet." : {
+
+    },
+    "That routine could not be found." : {
+
+    },
+    "The current progress will stay in History as ended early." : {
+
+    },
+    "The first release has no account, advertising, analytics, or required network connection." : {
+
+    },
+    "The laundry cycle could not be restored safely." : {
+
+    },
+    "The routine sets the steps and default timer lengths for future loads." : {
+
+    },
+    "The saved laundry step is no longer valid." : {
+
+    },
+    "The saved laundry timeline could not be restored safely." : {
+
+    },
+    "The settings store %@ is unavailable." : {
+
+    },
+    "The timer is based on its saved finish time." : {
+
+    },
+    "The timer marks when this step is ready. Laundry Pets will still wait for you to confirm the next action." : {
+
+    },
+    "This companion may have been removed on another screen." : {
+
+    },
+    "This cycle" : {
+
+    },
+    "This is the laundry your companion helps you care for." : {
+
+    },
+    "This laundry cycle changed. Its latest step is now shown." : {
+
+    },
+    "This pet already has laundry in progress." : {
+
+    },
+    "This routine ended before every step was completed. Nothing was added to the completion streak." : {
+
+    },
+    "This step waits until you mark it complete." : {
+
+    },
+    "Time remaining" : {
+
+    },
+    "Time to %@. Your next step is waiting." : {
+
+    },
+    "Timed step" : {
+
+    },
+    "Timer durations must be greater than zero." : {
+
+    },
+    "Timer-ready reminders" : {
+
+    },
+    "Timer-ready reminders identify the companion and next physical action. Laundry-due reminders follow each companion’s care rhythm." : {
+
+    },
+    "Timing" : {
+
+    },
+    "Total elapsed" : {
+
+    },
+    "Towels" : {
+
+    },
+    "Try Again" : {
+
+    },
+    "Turn On Notifications" : {
+
+    },
+    "Type" : {
+
+    },
+    "Typical finish time" : {
+
+    },
+    "Unavailable" : {
+
+    },
+    "Updating the laundry step" : {
+
+    },
+    "Use a timer" : {
+
+    },
+    "Version" : {
+
+    },
+    "View full privacy policy" : {
+
+    },
+    "Wash" : {
+
+    },
+    "Wash & Dry" : {
+
+    },
+    "Wash and dry" : {
+
+    },
+    "Wash, Dry & Put Away" : {
+
+    },
+    "Wash, Hang Dry & Put Away" : {
+
+    },
+    "Wash, dry, put away" : {
+
+    },
+    "Wash, hang dry, put away" : {
+
+    },
+    "Weekly" : {
+
+    },
+    "When notifications are enabled, iOS receives only the local reminder content needed to identify the relevant companion and laundry step. Laundry Pets does not send that information to a server." : {
+
+    },
+    "You can change this later. Timers remind you when a step is ready; physical steps always wait for your confirmation." : {
+
+    },
+    "Your change was saved, but Laundry Pets couldn’t refresh its view of the data. Refresh to continue." : {
+
+    },
+    "Your companion" : {
+
+    },
+    "Your companion is safe, but those preferences could not be saved. You can adjust them in Settings." : {
+
+    },
+    "Your companions" : {
+
+    },
+    "Your data" : {
+
+    },
+    "Your first finished load will appear here" : {
+
+    },
+    "Your settings were saved, but Laundry Pets couldn’t refresh its view. Try again to continue." : {
+
+    },
+    "completed" : {
+
+    },
+    "current step" : {
+
+    },
+    "finish %@" : {
+
+    },
+    "laundry" : {
+
+    },
+    "move to %@" : {
+
+    },
+    "notification.action.complete_step" : {
+      "comment" : "Notification action that continues the active laundry cycle.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Continue Cycle"
+          }
+        }
+      }
+    },
+    "notification.action.open_pet" : {
+      "comment" : "Notification action that opens the relevant laundry pet.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Open Laundry Pets"
+          }
+        }
+      }
+    },
+    "notification.action.start_cycle" : {
+      "comment" : "Notification action that starts a laundry cycle.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Start a Cycle"
+          }
+        }
+      }
+    },
+    "notification.due_reminder.body" : {
+      "comment" : "Gentle notification body when a pet's laundry is ready for care.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "When you are ready, start the next laundry cycle."
+          }
+        }
+      }
+    },
+    "notification.due_reminder.title_format" : {
+      "comment" : "Gentle due-reminder title. The placeholder is the pet name.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ could use some care"
+          }
+        }
+      }
+    },
+    "notification.next_action.body_format" : {
+      "comment" : "Laundry-stage notification body. The placeholder is the localized next action.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Time to %@. Your next step is waiting."
+          }
+        }
+      }
+    },
+    "notification.next_action.title_format" : {
+      "comment" : "Laundry-stage notification title. The placeholder is the pet name.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ is ready"
+          }
+        }
+      }
+    },
+    "upcoming" : {
+
+    },
+    "·" : {
+
+    }
+  },
+  "version" : "1.0"
+}

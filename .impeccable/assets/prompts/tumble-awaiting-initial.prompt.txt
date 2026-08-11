@@ -1,0 +1,8 @@
+Use case: precise-object-edit
+Asset type: Tumble character state cutout for native iOS action-needed hero
+Input images: Image 1 is the canonical settled master anchor and edit target.
+Primary request: Derive the AWAITING ACTION state from Image 1. Change only the pose and restrained expression: lean the towel body forward very subtly, raise exactly one small towel-fold nub on the viewer-right side as a modest gesture, keep both small navy embroidered eyes open and alert, and use a short encouraging embroidered smile. The feeling is ready and helpful, never alarmed.
+Identity invariants: preserve the exact same character identity, body proportions, canvas placement, three-quarter frontal viewpoint, baseline, folded-corner ear construction and placement, eye spacing and size, navy embroidery, terry texture, two sky-blue lower-body stripes, matching ear stripes, blank navy tag on viewer-left side, palette, lighting, authored contour, and approximately 72% canvas-height occupancy from Image 1.
+Scene/backdrop: keep the perfectly flat, uniform solid #ff00ff chroma-key background unchanged, including every corner; no shadow, gradient, texture, floor plane, reflection, or lighting variation; do not use #ff00ff in the subject.
+Constraints: one complete character only with generous padding; one subtle fold-nub gesture only; no alarm marks, anxiety, text, watermark, cast shadow, scenery, extra objects, clothing, appliances, bubbles, or second character.
+Avoid: redesigning or restyling Tumble; large limb, waving hand, babyish emotion; changing stripe count, tag placement, material, colors, scale, crop, or camera.

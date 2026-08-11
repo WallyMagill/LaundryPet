@@ -1,0 +1,8 @@
+Use case: precise-object-edit
+Asset type: Tumble character state cutout for native iOS active timer hero
+Input images: Image 1 is the canonical settled master anchor and edit target.
+Primary request: Derive the TIMING state from Image 1. Change only the pose and restrained expression: maintain a stable upright towel body, lift both folded-corner ears just slightly as if attentive, keep the same two small navy embroidered oval eyes with a focused patient look, use a tiny calm neutral embroidered mouth, and add exactly one very small stitched sun-yellow dash floating above the viewer-right ear as an activity cue.
+Identity invariants: preserve the exact same character identity, body proportions, canvas placement, three-quarter frontal viewpoint, baseline, ear construction, eye spacing and size, navy embroidery, terry texture, two sky-blue lower-body stripes, matching ear stripes, blank navy tag on viewer-left side, palette, lighting, authored contour, and approximately 72% canvas-height occupancy from Image 1.
+Scene/backdrop: keep the perfectly flat, uniform solid #ff00ff chroma-key background unchanged, including every corner; no shadow, gradient, texture, floor plane, reflection, or lighting variation; do not use #ff00ff in the subject.
+Constraints: one complete character only with generous padding; exactly one tiny yellow dash and no other symbols; no appliance, clock, bubbles, clothes, text, watermark, cast shadow, scenery, extra objects, or second character.
+Avoid: redesigning or restyling Tumble; frantic or babyish emotion; changing stripe count, tag placement, material, colors, scale, crop, or camera.

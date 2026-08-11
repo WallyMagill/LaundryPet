@@ -1,0 +1,7 @@
+Use case: precise-object-edit
+Asset type: production iOS application icon, dark appearance variant
+Input images: Image 1 is the approved default Laundry Pets app-icon master and is the edit target.
+Primary request: Derive a dark-appearance icon by changing only the palette and restrained illumination. Preserve the exact composition, Tumble silhouette and identity, face, ear construction, two lower stripes and ear stripes, blank side tag, sun disk location and size, single cloud location and size, crop, scale, and square edge-to-edge framing from Image 1.
+Palette edit: replace the sky-blue field with a rich matte deep navy #071A33; keep Tumble cloud-white but slightly warm and softly luminous; shift the two sky-blue stripe treatments to a clear lighter sky blue #69A7E3; keep the embroidered face and tag nearly black navy with enough contrast; retain the large sun disk as muted warm sun yellow #E7B83F; make the single cloud a subdued pale blue-white #DCEAF4. Maintain the tactile screen-print and restrained woven texture.
+Constraints: no transparent pixels; no geometry changes; no added or removed elements; no words, border, rounded-square mask, gradient, glow halo, drop shadow, gloss, paw print, basket, appliance, watermark, or tiny decoration.
+Avoid: black crushed details, neon colors, excessive glow, restyling Tumble, moving any element, changing expression or stripe count.

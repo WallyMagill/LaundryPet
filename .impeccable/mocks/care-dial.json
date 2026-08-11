@@ -1,0 +1,8 @@
+{
+  "name": "Care Dial",
+  "direction": "Domestic Weather Station",
+  "viewport": "852x1846 portrait iPhone composition",
+  "promptFile": "care-dial.prompt.txt",
+  "approved": false,
+  "decision": "Not selected because the rigid circular topology compresses Dynamic Type and multi-stage detail."
+}

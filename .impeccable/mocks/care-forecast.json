@@ -1,0 +1,8 @@
+{
+  "name": "Care Forecast",
+  "direction": "Domestic Weather Station",
+  "viewport": "851x1847 portrait iPhone composition",
+  "promptFile": "care-forecast.prompt.txt",
+  "approved": false,
+  "decision": "Not selected because the multi-pet swatch strip competes with the intentionally complete one-pet experience."
+}
